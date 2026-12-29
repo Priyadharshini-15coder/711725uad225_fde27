@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T09:44:06Z",
+  "generated_at": "2026-12-29T09:56:29Z",
   "installation_id": "8e9393d6-5eda-4fda-8079-f51355f9a3fb",
   "integrity_flags": [],
-  "log_head_hash": "9e478c1be27fb7987fb4f3882bb511b51e4f0d392b4befae56b8871afbb95b33",
-  "log_head_seq": 11,
-  "previous_commit": "3c5a5fde8e94f6d62b89388c78b3993d0648ebf4",
-  "previous_snapshot_hash": "37f1c812ba25bcc8f5fb623600ba24a36acbe8d769e648aa0dc8aea692249c59",
-  "sealed_count": 0,
-  "sealed_head_sha256": null,
-  "snapshot_id": "e4d53a9e-4a2d-4356-9b91-53f7d6f377dc",
+  "log_head_hash": "00e27589d08a44dd7909197b9d7600e4838421b1f255e08b6212f57941ff99c9",
+  "log_head_seq": 23,
+  "previous_commit": "bf8f1eca4ae01b5df70b4f658fb04ba77f06ab9b",
+  "previous_snapshot_hash": "6b2f508f51cc3b8641b661ed0c4adc81019f8b2c2f328da1a320493ea61318a0",
+  "sealed_count": 1,
+  "sealed_head_sha256": "9929e0932728ce9638a8a108bdecc16fa31a1e598174f3963c6ac8f52adb2d04",
+  "snapshot_id": "4f62aa57-00e9-42bb-bf24-cf6ddb12c1f6",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -23,6 +23,14 @@
       {
         "earned_at": "2026-12-29T09:44:03Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-29T09:56:25Z",
+        "id": "module_complete"
+      },
+      {
+        "earned_at": "2026-12-29T09:56:25Z",
+        "id": "module_mastered"
       }
     ],
     "modules": [
@@ -163,7 +171,10 @@
         ],
         "activities_passed": 10,
         "activities_total": 17,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 10000,
+          "score": 10000
+        },
         "module_id": "d01-first-program"
       },
       {
@@ -2973,7 +2984,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 50
+    "xp_total": 65
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
