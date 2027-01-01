@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-01T10:41:36Z",
+  "generated_at": "2027-01-01T11:11:11Z",
   "installation_id": "8e9393d6-5eda-4fda-8079-f51355f9a3fb",
   "integrity_flags": [],
-  "log_head_hash": "739bf7c9ff3a288719ddc10e2a50727d191808be1a3f1357e7cea6a953ce9c8c",
-  "log_head_seq": 75,
-  "previous_commit": "a05ead378ad28363de2da9cb5c43546441a1b800",
-  "previous_snapshot_hash": "16de7e1840a97cf5a47b12df493434266be53a6127175d38f683be6e9c425d50",
+  "log_head_hash": "f6304b69c8ebdb9671b25358d6d57fa7f9e16ecfec62a8420421fd0267adf93f",
+  "log_head_seq": 79,
+  "previous_commit": "30cb9ac3cd125dd602bacbfdcddbbbbce6c83263",
+  "previous_snapshot_hash": "0fbe53a29dd74293e76c0e540c45e99ad183891e14c42496887fb3e8a5b3708f",
   "sealed_count": 3,
   "sealed_head_sha256": "c50feec007e6cdb149a476c0a968b84afdcb882e5717bd4653e71986b25c9417",
-  "snapshot_id": "9baf09ae-bb53-4e97-8320-355a18e47854",
+  "snapshot_id": "3ffb57b2-7631-4776-bf53-2538e4aabf05",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -490,9 +490,12 @@
           },
           {
             "activity_id": "d4-fill-function",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d4-first-function",
@@ -511,15 +514,21 @@
           },
           {
             "activity_id": "d4-fix-none",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "d4-priority-function",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "d4-q-delivery",
@@ -571,9 +580,12 @@
           },
           {
             "activity_id": "d4-step-functions",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 5,
+              "score": 5
+            },
+            "passed": true
           },
           {
             "activity_id": "d4-why-function",
@@ -585,7 +597,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 3,
+        "activities_passed": 7,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d04-functions"
@@ -3067,7 +3079,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 214
+    "xp_total": 238
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3088,6 +3100,8 @@
     "work/d03-loops/d3-fix-reset.py.age",
     "work/d03-loops/d3-print-rooms.py.age",
     "work/d03-loops/d3-water-report.py.age",
-    "work/d04-functions/d4-first-function.py.age"
+    "work/d04-functions/d4-first-function.py.age",
+    "work/d04-functions/d4-fix-none.py.age",
+    "work/d04-functions/d4-priority-function.py.age"
   ]
 }
